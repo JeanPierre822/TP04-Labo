@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej10
+Algoritmo Tp04Ej10
 	
     Definir nombre1,nombre2,nombre3 Como Cadena
     Definir apellido1,apellido2,apellido3 Como Cadena

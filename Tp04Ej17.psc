@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej17
+Algoritmo Tp04Ej17
 
 		
 		Definir a,b,c,delta,x1,x2 Como Real

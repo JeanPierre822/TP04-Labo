@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej05
+Algoritmo Tp04Ej05
 	
     Definir opcion Como Entero
 	

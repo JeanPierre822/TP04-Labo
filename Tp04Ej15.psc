@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej15
+Algoritmo Tp04Ej15
 		Definir num Como Entero
 		
 		Repetir

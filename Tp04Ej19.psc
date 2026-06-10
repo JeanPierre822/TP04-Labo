@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej19
+Algoritmo Tp04Ej19
 		
 		Definir num Como Entero
 		

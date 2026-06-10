@@ -1,4 +1,4 @@
-Algoritmo  Tp05Ej06
+Algoritmo  Tp04Ej06
 	
     Definir compra,pago Como Real
     Definir color Como Caracter

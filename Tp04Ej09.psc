@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej09
+Algoritmo Tp04Ej09
 		
 		Definir edad Como Entero
 		Definir sexo Como Caracter

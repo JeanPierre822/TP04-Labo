@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej01
+Algoritmo Tp04Ej01
 		
 		Definir codigo Como Caracter
 		

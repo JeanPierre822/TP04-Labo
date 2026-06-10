@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej22
+Algoritmo Tp04Ej22
 		
 		Definir lado1,lado2,lado3 Como Real
 		

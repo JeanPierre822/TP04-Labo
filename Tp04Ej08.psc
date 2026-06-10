@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej08
+Algoritmo Tp04Ej08
 		Definir compra,descuento Como Real
 		Definir num Como Entero
 		

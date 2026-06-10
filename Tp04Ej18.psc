@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej18
+Algoritmo Tp04Ej18
 
 		Definir opcio Como Entero
 		Definir val Como Real

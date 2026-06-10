@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej13
+Algoritmo Tp04Ej13
 	
     Definir A,B Como Caracter
 	

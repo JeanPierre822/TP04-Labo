@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej21
+Algoritmo Tp04Ej21
 		Definir a1,a2,a3,b1,b2,b3 Como Entero
 		Definir interseccion Como Entero
 		

@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej14
+Algoritmo Tp04Ej14
 		
 		Definir cantidad Como Entero
 		Definir precio,total,descuento,pagar Como Real

@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej07
+Algoritmo Tp04Ej07
 	
     Definir r Como Caracter
 	

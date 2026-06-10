@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej16
+Algoritmo Tp04Ej16
 		
 		Definir h,m,s Como Entero
 		Definir periodo Como Caracter

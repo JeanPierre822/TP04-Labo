@@ -1,4 +1,4 @@
-Algoritmo Tp05Ej20
+Algoritmo Tp04Ej20
 		
 		Definir i1,i2,i3 Como Entero
 		Definir suma Como Entero
